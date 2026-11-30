@@ -13,17 +13,17 @@ count_FN = ((df['Actual Quality'] == 'OK') & (df['Predicted Quality'] == 'NOK'))
 #Computing Accuracy:
 Accuracy = (count_TP + count_TN)/(count_TP + count_TN + count_FN + count_FP)
 
-#Computing Precission:
-Precission = count_TP/(count_TP + count_FP)
+#Computing Precision:
+Precision = count_TP/(count_TP + count_FP)
 
 #Computing Recall:
 Recall = count_TP/(count_TP + count_FN)
 
 #Computing F1-Score:
-F1_Score = (2*Precission*Recall)/(Precission + Recall)
+F1_Score = (2*Precision*Recall)/(Precision + Recall)
 
 print(f"\nTP = {count_TP} \nTN = {count_TN} \nFP = {count_FP} \nFN = {count_FN}")
-print(f"\nAccuracy = {Accuracy:.3f} \nPrecission = {Precission:.3f} \nRecall = {Recall:.3f} \nF1-Score = {F1_Score:.3f}" )
+print(f"\nAccuracy = {Accuracy:.3f} \nPrecision = {Precision:.3f} \nRecall = {Recall:.3f} \nF1-Score = {F1_Score:.3f}" )
 
 cm = pd.crosstab(
     df['Actual Quality'],
