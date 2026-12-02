@@ -5,10 +5,10 @@ df = pd.read_csv("Observation.csv")
 df.info()
 
 #Finding True Positives, True Negative, False Positive & False Negative:
-count_TP = ((df['Actual Quality'] == 'OK') & (df['Predicted Quality'] == 'OK')).sum()
-count_TN = ((df['Actual Quality'] == 'NOK') & (df['Predicted Quality'] == 'NOK')).sum()
-count_FP = ((df['Actual Quality'] == 'NOK') & (df['Predicted Quality'] == 'OK')).sum()
-count_FN = ((df['Actual Quality'] == 'OK') & (df['Predicted Quality'] == 'NOK')).sum()
+count_TP = ((df['Actual Quality'] == 'NOK') & (df['Predicted Quality'] == 'NOK')).sum()
+count_TN = ((df['Actual Quality'] == 'OK') & (df['Predicted Quality'] == 'OK')).sum()
+count_FP = ((df['Actual Quality'] == 'OK') & (df['Predicted Quality'] == 'NOK')).sum()
+count_FN = ((df['Actual Quality'] == 'NOK') & (df['Predicted Quality'] == 'OK')).sum()
 
 #Computing Accuracy:
 Accuracy = (count_TP + count_TN)/(count_TP + count_TN + count_FN + count_FP)
