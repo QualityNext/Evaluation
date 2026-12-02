@@ -49,3 +49,7 @@ All possible conditions can be visualised as:
 - By increasing the sensitivity of our Testing Equipment we can reduce the β-Error but this will increase our α-Error.
 - With our Testing Equipment if we want to measure the thickness of a product with acceptable limit 9.5 mm to 10.5 mm. By increasing the sensitivity of our test equipment we decided to flag the product NOK above or below the limit 10.3 mm and 9.7 mm respectively, this will reduce the number of time we pass a defective product, or reduce β-Error but it will increase the rejection of acceptable products, or increase α-Error. Conversely if we decide to set the testing machine with reduced sensitivity, by allowing it to accept products within 9.2 mm to 10.8 mm this will reduce the number of rejection of acceptable parts but allow not acceptable parts to pass without flagging it NOK.
 - Setting the machine to exactly as per the acceptable limits is not possible because of measurement uncertainity, variation of environmental conditions and many random event that do not allow exact measurement. So, we have to use our engineering judgement.
+
+
+### YouTube Link: 
+https://youtu.be/gWrmGPa6tPE
